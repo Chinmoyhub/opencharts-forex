@@ -1,45 +1,45 @@
 # 📈 OpenCharts Forex
 
-**Free forex chart website — TradingView jaisa chart, bina subscription ke.**
+**A free forex chart website — TradingView-style charts, no subscription needed.**
 
 🔗 **Live website:** https://chinmoyhub.github.io/opencharts-forex/
 
-## Kya-kya hai
+## Features
 
-- **7 forex pair:** EURUSD, GBPUSD, USDJPY, AUDUSD, USDCHF, USDCAD, XAUUSD (Gold)
-- **Live price** har 60 second me update (Twelve Data free plan)
-- **Timeframe:** 1m, 5m, 15m, 30m, 1h, 4h, 1d, 1w
+- **7 forex pairs:** EURUSD, GBPUSD, USDJPY, AUDUSD, USDCHF, USDCAD, XAUUSD (Gold)
+- **Live prices** updated every 60 seconds (Twelve Data free plan)
+- **Timeframes:** 1m, 5m, 15m, 30m, 1h, 4h, 1d, 1w
 - **Indicators:** SMA, EMA, RSI, MACD, Bollinger Bands, ATR, Stochastic, VWAP
-- **Drawing tools:** trend line, Fibonacci, rectangle, horizontal line, text
-- **Paper trading:** $100,000 nakli paisa, market/limit/stop order, SL/TP ke saath
-- **Session replay:** purana chart chala kar practice
-- **Trade journal:** apne trade note karo
+- **Drawing tools:** trend lines, Fibonacci, rectangles, horizontal lines, text
+- **Paper trading:** $100,000 virtual balance, market/limit/stop orders with SL/TP
+- **Session replay:** replay past charts to practice
+- **Trade journal:** log your trades with notes
 
-## Kaise use karein
+## How to use
 
-1. Website kholo: https://chinmoyhub.github.io/opencharts-forex/
-2. Pehli baar **Twelve Data API key** mangega.
-   Free key yahan se milegi: https://twelvedata.com/pricing (Basic free plan, card nahi lagta)
-3. Key dalo — wo sirf tumhare browser me save hogi, server par nahi jati.
-4. Pair chuno aur chart dekho. Paper trading se practice karo.
+1. Open the website: https://chinmoyhub.github.io/opencharts-forex/
+2. On first visit it asks for a **Twelve Data API key**.
+   Get a free key here: https://twelvedata.com/pricing (Basic free plan, no card required)
+3. Paste the key — it is saved only in your browser, never sent to any server.
+4. Pick a pair and start charting. Practice with paper trading.
 
-> ⚠️ Ye sirf seekhne/practice ke liye hai. Paper trading me nakli paisa hai,
-> asli order nahi lagta. Forex trading me asli paisa lagane se pehle risk samjho.
+> ⚠️ For learning and practice only. Paper trading uses virtual money —
+> no real orders are placed. Understand the risk before trading real money in forex.
 
-## Free plan ki limit
+## Free plan limits
 
-- Twelve Data free: roz 800 request, minute me 8
-- Isiliye price har 60 second me update hota hai, tick-by-tick nahi
-- Chart zyada der khula rakho to din ki limit khatm ho sakti hai;
-  limit khatm ho to agle din (UTC midnight) phir chalega
+- Twelve Data free plan: 800 requests/day, 8 requests/minute
+- That is why prices update every 60 seconds instead of tick-by-tick
+- Leaving the chart open all day can use up the daily limit;
+  it resets at midnight UTC
 
 ## Tech
 
-- [OpenCharts](https://github.com/dylanpersonguy/OpenCharts) (MIT) par bana hai
-- Chart: TradingView Lightweight Charts
-- Data: Twelve Data API (forex adapter khud banaya gaya hai)
+- Built on [OpenCharts](https://github.com/dylanpersonguy/OpenCharts) (MIT)
+- Charts: TradingView Lightweight Charts
+- Data: Twelve Data API with a custom forex adapter
 - Hosting: GitHub Pages
 
 ## License
 
-MIT. OpenCharts aur Lightweight Charts ke original license unke repo me hain.
+MIT. OpenCharts and Lightweight Charts keep their original licenses in their repositories.
